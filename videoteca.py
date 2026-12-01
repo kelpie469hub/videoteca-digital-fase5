@@ -2,7 +2,7 @@
 # Curso: Fundamentos de Programación
 # Fase 5 - Evaluación Final POA
 # Problema 4: Videoteca digital
-# Estudiante: Escribe aquí tu nombre completo
+# Estudiante: Monica Tatiana Saenz Santamaria
 
 # Matriz con los títulos de la videoteca
 videoteca = [
